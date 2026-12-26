@@ -1,0 +1,204 @@
+[2026-12-26 16:43:19] TSF significance study modal_v4, run ID 2026-12-26_164319_seed1
+[2026-12-26 16:43:19] RANDOM SEED: 1
+[2026-12-26 16:43:19] Random runs per test: 9,999
+[2026-12-26 16:43:19] Excluded tickers: none
+[2026-12-26 16:43:19] To reproduce these runs: python3 -m modal run tsf_significance_study_modal_v4.py --seed 1 --runs 9999 --exclude none
+[2026-12-26 16:43:19] Modal containers: 100, Mac Python 3.9.6
+[2026-12-26 16:43:19] Running 9,999 random runs in 100 Modal containers
+[2026-12-26 16:44:40]   1/100 containers finished, 1.4 min
+[2026-12-26 16:44:45]   2/100 containers finished, 1.4 min
+[2026-12-26 16:44:45]   3/100 containers finished, 1.4 min
+[2026-12-26 16:44:51]   4/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   5/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   6/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   7/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   8/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   9/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   10/100 containers finished, 1.5 min
+[2026-12-26 16:44:51]   11/100 containers finished, 1.5 min
+[2026-12-26 16:44:52]   12/100 containers finished, 1.5 min
+[2026-12-26 16:44:52]   13/100 containers finished, 1.5 min
+[2026-12-26 16:44:52]   14/100 containers finished, 1.5 min
+[2026-12-26 16:44:52]   15/100 containers finished, 1.5 min
+[2026-12-26 16:44:52]   16/100 containers finished, 1.6 min
+[2026-12-26 16:44:52]   17/100 containers finished, 1.6 min
+[2026-12-26 16:44:52]   18/100 containers finished, 1.6 min
+[2026-12-26 16:44:52]   19/100 containers finished, 1.6 min
+[2026-12-26 16:44:52]   20/100 containers finished, 1.6 min
+[2026-12-26 16:44:52]   21/100 containers finished, 1.6 min
+[2026-12-26 16:44:53]   22/100 containers finished, 1.6 min
+[2026-12-26 16:44:53]   23/100 containers finished, 1.6 min
+[2026-12-26 16:44:53]   24/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   25/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   26/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   27/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   28/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   29/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   30/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   31/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   32/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   33/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   34/100 containers finished, 1.6 min
+[2026-12-26 16:44:54]   35/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   36/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   37/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   38/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   39/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   40/100 containers finished, 1.6 min
+[2026-12-26 16:44:55]   41/100 containers finished, 1.6 min
+[2026-12-26 16:44:57]   42/100 containers finished, 1.6 min
+[2026-12-26 16:44:57]   43/100 containers finished, 1.6 min
+[2026-12-26 16:44:57]   44/100 containers finished, 1.6 min
+[2026-12-26 16:44:57]   45/100 containers finished, 1.6 min
+[2026-12-26 16:44:58]   46/100 containers finished, 1.6 min
+[2026-12-26 16:44:58]   47/100 containers finished, 1.6 min
+[2026-12-26 16:44:58]   48/100 containers finished, 1.6 min
+[2026-12-26 16:44:58]   49/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   50/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   51/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   52/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   53/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   54/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   55/100 containers finished, 1.7 min
+[2026-12-26 16:44:58]   56/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   57/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   58/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   59/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   60/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   61/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   62/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   63/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   64/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   65/100 containers finished, 1.7 min
+[2026-12-26 16:44:59]   66/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   67/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   68/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   69/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   70/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   71/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   72/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   73/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   74/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   75/100 containers finished, 1.7 min
+[2026-12-26 16:45:00]   76/100 containers finished, 1.7 min
+[2026-12-26 16:45:05]   77/100 containers finished, 1.8 min
+[2026-12-26 16:45:05]   78/100 containers finished, 1.8 min
+[2026-12-26 16:45:05]   79/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   80/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   81/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   82/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   83/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   84/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   85/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   86/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   87/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   88/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   89/100 containers finished, 1.8 min
+[2026-12-26 16:45:06]   90/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   91/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   92/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   93/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   94/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   95/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   96/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   97/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   98/100 containers finished, 1.8 min
+[2026-12-26 16:45:07]   99/100 containers finished, 1.8 min
+[2026-12-26 16:45:14]   100/100 containers finished, 1.9 min
+[2026-12-26 16:45:14]   TSF exits that match the recorded exits: 3,624,405 of 3,624,423
+
+[2026-12-26 16:45:14] Checks and settings
+[2026-12-26 16:45:14]   Run ID: 2026-12-26_164319_seed1
+[2026-12-26 16:45:14]   Random seed: 1
+[2026-12-26 16:45:14]   Command that reproduces these runs: python3 -m modal run tsf_significance_study_modal_v4.py --seed 1 --runs 9999 --exclude none
+[2026-12-26 16:45:14]   Study started: 2026-12-26T16:43:19-06:00
+[2026-12-26 16:45:14]   TSF entries, first and last: 2021-01-04 to 2026-08-20
+[2026-12-26 16:45:14]   Last price date: 2026-12-23
+[2026-12-26 16:45:14]   Stocks with TSF trades: 945
+[2026-12-26 16:45:14]   Stocks in the price file: 945
+[2026-12-26 16:45:14]   Stocks whose prices end more than 10 days before the last price date: 19
+[2026-12-26 16:45:14]   TSF distinct trades in those stocks: 71,814
+[2026-12-26 16:45:14]   Stocks whose prices begin more than 10 days after the entry start date: 18
+[2026-12-26 16:45:14]   TSF distinct trades in the input file: 3,626,208
+[2026-12-26 16:45:15]   Excluded tickers: none
+[2026-12-26 16:45:15]   TSF distinct trades removed with the excluded tickers: 0
+[2026-12-26 16:45:15]   TSF distinct trades used: 3,624,423
+[2026-12-26 16:45:15]   Removed: no price 120 days after entry: 1,785
+[2026-12-26 16:45:15]   TSF exits recalculated from daily prices that match the record: 3,624,405 of 3,624,423 (99.9995%)
+[2026-12-26 16:45:15]   Price rows skipped for a missing or zero price: 1
+[2026-12-26 16:45:15]   Average share of random trades given a redrawn date: 0.23%
+[2026-12-26 16:45:15]   Trading cost deducted from TSF and random trades: 0.1% on each buy and 0.1% on each sell
+[2026-12-26 16:45:15]   Random runs per test: 9,999
+[2026-12-26 16:45:15]   Block length in trading days: 83
+[2026-12-26 16:45:15]   Data exported from Neon (UTC): 2026-12-25T00:21:18+00:00
+[2026-12-26 16:45:15]   Study completed: 2026-12-26T16:45:14-06:00
+[2026-12-26 16:45:15]   Study script: tsf_significance_study_modal_v4.py
+[2026-12-26 16:45:15]   Python and NumPy versions in the Modal containers: 3.11 and 2.4.2
+[2026-12-26 16:45:15]   Modal containers: 100
+[2026-12-26 16:45:15]   SHA-256 of tsf_distinct_trades.parquet: faa029d5ee530fdba3302f0ddeed080e2f92564c423682b2ce97d542867b52cc
+[2026-12-26 16:45:15]   SHA-256 of daily_prices.parquet: b475db5fd407b794f990b035c55065ec57c52590203248c445712f2fd29e8ca4
+[2026-12-26 16:45:15]   Sector file: stock_sectors.parquet
+[2026-12-26 16:45:15]   SHA-256 of stock_sectors.parquet: 0af283b856e3e378ad2f95fa957aafa9ae13fd0bf6cd8af8d6c3431d9ccb5b0e
+
+[2026-12-26 16:45:28] COMPLETE in 2.2 min
+
+[2026-12-26 16:45:28] EV after costs    Entry                 TSF    Random         Edge  vs random   p-value
+[2026-12-26 16:45:28] 5% target         Random price        1.83%     1.31%    +0.52 pts     +39.5%    0.0001
+[2026-12-26 16:45:28] 5% target         Open                1.83%     1.33%    +0.50 pts     +37.4%    0.0002
+[2026-12-26 16:45:28] 5% target         Close               1.83%     1.33%    +0.49 pts     +37.0%    0.0001
+[2026-12-26 16:45:28] 7% target         Random price        2.28%     1.71%    +0.57 pts     +33.4%    0.0004
+[2026-12-26 16:45:28] 7% target         Open                2.28%     1.72%    +0.56 pts     +32.2%    0.0005
+[2026-12-26 16:45:28] 7% target         Close               2.28%     1.73%    +0.55 pts     +31.8%    0.0004
+[2026-12-26 16:45:28] 10% target        Random price        2.81%     2.19%    +0.62 pts     +28.3%    0.0023
+[2026-12-26 16:45:28] 10% target        Open                2.81%     2.19%    +0.62 pts     +28.2%    0.0026
+[2026-12-26 16:45:28] 10% target        Close               2.81%     2.21%    +0.60 pts     +27.2%    0.0037
+
+[2026-12-26 16:45:28] Reached target    Entry                 TSF    Random         Edge  vs random   p-value
+[2026-12-26 16:45:28] 5% target         Random price       84.67%    82.55%    +2.12 pts      +2.6%    0.0002
+[2026-12-26 16:45:28] 5% target         Open               84.67%    82.44%    +2.24 pts      +2.7%    0.0002
+[2026-12-26 16:45:28] 5% target         Close              84.67%    82.67%    +2.01 pts      +2.4%    0.0002
+[2026-12-26 16:45:28] 7% target         Random price       78.37%    75.82%    +2.55 pts      +3.4%    0.0002
+[2026-12-26 16:45:28] 7% target         Open               78.37%    75.79%    +2.58 pts      +3.4%    0.0002
+[2026-12-26 16:45:28] 7% target         Close              78.37%    75.86%    +2.51 pts      +3.3%    0.0002
+[2026-12-26 16:45:28] 10% target        Random price       69.04%    66.18%    +2.86 pts      +4.3%    0.0002
+[2026-12-26 16:45:28] 10% target        Open               69.04%    66.16%    +2.88 pts      +4.3%    0.0002
+[2026-12-26 16:45:28] 10% target        Close              69.04%    66.17%    +2.87 pts      +4.3%    0.0002
+
+[2026-12-26 16:45:28] EV per 30 days heldEntry                 TSF    Random         Edge  vs random   p-value
+[2026-12-26 16:45:28] 5% target         Random price        1.55%     1.00%    +0.55 pts     +55.1%    0.0001
+[2026-12-26 16:45:28] 5% target         Open                1.55%     1.02%    +0.53 pts     +52.5%    0.0001
+[2026-12-26 16:45:28] 5% target         Close               1.55%     1.02%    +0.54 pts     +52.8%    0.0001
+[2026-12-26 16:45:28] 7% target         Random price        1.48%     1.02%    +0.46 pts     +45.7%    0.0002
+[2026-12-26 16:45:28] 7% target         Open                1.48%     1.03%    +0.45 pts     +43.9%    0.0002
+[2026-12-26 16:45:28] 7% target         Close               1.48%     1.02%    +0.46 pts     +44.6%    0.0001
+[2026-12-26 16:45:28] 10% target        Random price        1.41%     1.02%    +0.38 pts     +37.6%    0.0005
+[2026-12-26 16:45:28] 10% target        Open                1.41%     1.03%    +0.38 pts     +37.0%    0.0006
+[2026-12-26 16:45:28] 10% target        Close               1.41%     1.03%    +0.38 pts     +36.8%    0.0006
+
+[2026-12-26 16:45:28] EV with returns capped at -50% and +50%Entry                 TSF    Random         Edge  vs random   p-value
+[2026-12-26 16:45:28] 5% target         Random price        1.89%     1.38%    +0.51 pts     +36.8%    0.0001
+[2026-12-26 16:45:28] 5% target         Open                1.89%     1.40%    +0.49 pts     +34.7%    0.0002
+[2026-12-26 16:45:28] 5% target         Close               1.89%     1.40%    +0.49 pts     +35.3%    0.0001
+[2026-12-26 16:45:28] 7% target         Random price        2.36%     1.80%    +0.56 pts     +31.4%    0.0004
+[2026-12-26 16:45:28] 7% target         Open                2.36%     1.81%    +0.55 pts     +30.3%    0.0005
+[2026-12-26 16:45:28] 7% target         Close               2.36%     1.81%    +0.55 pts     +30.2%    0.0004
+[2026-12-26 16:45:28] 10% target        Random price        2.91%     2.29%    +0.62 pts     +27.0%    0.0019
+[2026-12-26 16:45:28] 10% target        Open                2.91%     2.29%    +0.62 pts     +26.9%    0.0019
+[2026-12-26 16:45:28] 10% target        Close               2.91%     2.31%    +0.60 pts     +26.1%    0.0025
+
+[2026-12-26 16:45:28] Trade outcomes, random price entry (TSF / average random)
+[2026-12-26 16:45:28]                      Days held       Winner return     Forced-close return           Lost 20%+
+[2026-12-26 16:45:28] 5% target          35.3 / 39.3       5.45% / 5.29%       -18.21% / -17.53%       5.51% / 5.86%
+[2026-12-26 16:45:28] 7% target          46.2 / 50.5       7.44% / 7.32%       -16.41% / -15.90%       6.95% / 7.32%
+[2026-12-26 16:45:28] 10% target         59.9 / 64.3     10.47% / 10.40%       -14.26% / -13.87%       8.70% / 9.04%
+
+[2026-12-26 16:45:28] TSF EV by entry year, against random price entry in the same stocks and year
+[2026-12-26 16:45:28]   5% target, edge in points: 2021 +1.25  2022 +0.77  2023 +0.47  2024 +0.45  2025 +0.68  2026 +0.05
+[2026-12-26 16:45:28]   7% target, edge in points: 2021 +1.40  2022 +0.91  2023 +0.55  2024 +0.53  2025 +0.79  2026 +0.02
+[2026-12-26 16:45:29]   10% target, edge in points: 2021 +1.61  2022 +1.07  2023 +0.62  2024 +0.59  2025 +0.87  2026 -0.01
+
+[2026-12-26 16:45:29] Wrote:
+[2026-12-26 16:45:29]   tsf_significance_results_2026-12-26_164319_seed1.xlsx
+[2026-12-26 16:45:29]   random_runs_2026-12-26_164319_seed1.parquet
+[2026-12-26 16:45:29]   random_runs_groups_2026-12-26_164319_seed1.parquet
+[2026-12-26 16:45:29]   tsf_significance_log_2026-12-26_164319_seed1.txt
